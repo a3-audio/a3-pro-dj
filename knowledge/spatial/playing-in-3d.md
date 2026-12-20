@@ -65,6 +65,8 @@ Speeds in laps per bar, because tempo is the unit a DJ thinks in (at 120 BPM, on
 - **Never turn several sounds the same way at the same speed** — a rotating field can make people feel
   they are turning (auditory vection). [research A3]
 - **At most one audible event per mover every two beats.** [playbook rule 15, a hypothesis]
+- **What moves, per stem:** kick and backbeat snare never; hit-like percussion by SCAT or CROSS, never by laps;
+  melody and vocals in phrases from different places. See [stems by role](mj-playbook.md#7-stems-by-role-what-moves-and-what-never-does).
 
 ## Keep it alive: the breath
 

@@ -99,3 +99,105 @@ listened for is a move that did not happen.
     static on the 1.** [R + G; the hold-and-restart result (18) supports the "snap on the 1" half]
 33. **Echo throw → throw the return to the opposite side and let it drift back over 1-2 bars.** Needs its own path.
     [G; not in today's routing]
+
+## 7. Stems by role: what moves, and what never does
+
+Added 2026-12-20. Tags: **[maintainer]** = the maintainer's decision, a rule; **[suggestion]** = the dj-pro's
+proposal, to be tried; **[hypothesis]** = untested, goes into the listening test. None of section 7 has been
+through the movement lab's simulation.
+
+**The principle.** Every movement is motivated by the music, and no stem does the same thing all the time. [maintainer]
+*Nothing is more boring than a track that keeps moving the same way.* That is rule 19 for a single stem: a
+steady orbit is heard, then tuned out. The cost: a stem that moves on cue needs a cue. Either the DJ or the
+analysis has to know where the phrase, the fill and the build-up are; a move without that knowledge is a
+decoration, and the crowd notices decoration as noise.
+
+**Speeds are note values of the bar, never a length of the event.** [maintainer] 1/32, 1/16, 1/8, 1/4, 1/2, 1 bar,
+2 bars, 4 bars, each also as triplet and dotted. The same reason a DJM's effect rates and a synth's LFO or
+arpeggiator rates are note values: the DJ counts in the beat, not in seconds. A long event that runs slower than
+a short one drifts off the grid, and the crowd hears the drift. The cost: a long event gets several laps or
+shots, not one slow lap; set the number of repeats, not the speed.
+
+### Kick and the regular backbeat snare: never move
+
+[maintainer] Steady, in your face, centre-front. The reason is the room (the off-centre crowd localises a kick
+by the nearest speaker, rule 8) and the job: they are the pulse the floor stands on. A kick that wanders asks
+the floor to re-find the beat. Cost: none worth naming. Mapping: **STEADY**, no shot, no START POSITION change.
+Only a *deviation* from the pattern (a fill, a roll, a dropped hit) is allowed to move, as below.
+
+### Hats and percussion: every hit from another direction
+
+- **Single hits** (hats, shakers, claps, fills): **SCAT** or **CROSS** at the hit's note value, so each hit
+  lands somewhere other than the last. [maintainer] Never **ORBIT** laps: a lap is a path, a hit is a point; laps
+  on hits make no sense. The cost: a hit has no time to be followed, so the effect is spread, not a path; it only
+  works with the top end in the band (rule 6).
+- **Build-ups that accelerate** 1/4 → 1/8 → 1/16 → 1/32: a **chain of shots** following the acceleration, each
+  step at its own note value. [maintainer] The ear hears the move speed up with the hits; the cost is that the
+  chain must be written in the same bar grid as the build-up or it drifts against it.
+- **Rolls and drum fills** are where a percussion stem may scat even if its normal pattern is steady.
+  [maintainer: only deviations move; suggestion: a short **SCAT** per fill, one bar]
+- When a hat pattern is regular and the room needs the groove, leave it still and move it only on the
+  fill into the next phrase. [suggestion]
+
+### Bass: steady
+
+[maintainer, by rule 8; the rest suggestion] Below ~250 Hz nothing localises in a club; the bass holds the floor.
+Elevation: in a breakdown it may sink gently, never below the horizon (see Elevation). Cost: the bass is the
+stem that gets the least spatial life, on purpose.
+
+### Melodic lead and guitar: tell the story in phrases
+
+- **Position set** (START POSITION) per phrase: a part of the melody from back right, a short pause, then the
+  next part from front left. [maintainer] Each sentence is a place; the pause is the gap that makes the jump
+  readable (the ear needs ~336 ms, rule 18).
+- A **fast run of notes** may be an **ORBIT** to back left, ending where the next phrase begins. [maintainer]
+  Here a path is right, because a run of notes is one gesture, unlike a series of hits.
+- Note values: a phrase is 1 or 2 bars; the pause is 1/4 to 1/2 bar; the orbit of a run is 1/2 to 1 bar.
+  [suggestion]
+- Stays still: the stem holds its place during a held note or a repeating riff, and moves between phrases, not
+  inside a long tone. [suggestion]
+- Cost: each position change is an audible event (rule 15); two per phrase is the most.
+
+### Vocals: the same, and more so
+
+[maintainer: "for vocals as well"] A line from one place, the answer from another; the hook may stay in the middle
+to be the anchor the floor returns to. [suggestion] A vocal also carries the words, so **never fast, never
+a swirl on a phrase that matters**: the crowd must understand the line before it is thrown. The cost: a spoken or
+sung line that jumps mid-word is heard as a glitch, not a gesture; move on the breath between lines.
+
+### Pads and atmosphere: slow, wide, and the only place for long laps
+
+[suggestion] Drifts are allowed here (rule 4 lets a drift be the point): one lap per 4 bars or slower, wide band.
+They are the background that lets the lead stand out against. Stay still in a drop, when the drums carry.
+
+### Elevation: variation motivated by the music
+
+[maintainer; the figures are suggestion] Elevation follows the arrangement, on the tops of the mix (rule 9):
+
+| Moment | Elevation | Mapping |
+|---|---|---|
+| Drop | slow swell on the tops, one wave per phrase | **RISE**, 4 bars up, 4 bars down |
+| Roll | a lift that falls back | **RISE** with a short return, 1 bar |
+| Build-up | rise | **RISE** over the whole build-up, 8-16 bars (rule 32) |
+| Breakdown | bass and drums sink gently | a small downward offset; **never below the horizon** |
+
+The reason for the last line: a horizontal speaker layout cannot tell height below the horizon from
+height above it, so a sound sunk below the horizon is just a sound that gets quieter or disappears.
+The cost: elevation is heard worse than azimuth (rule 28) and only with high frequencies; a sunk bass is
+a feeling, not a position.
+
+### How to hear whether it works
+
+1. Close your eyes in the middle of the floor: can you say which phrase was where?
+2. Does the kick stay put through the whole drop? If you noticed it, it moved.
+3. Does each hat hit land somewhere other than the last? Is it still the same hat?
+4. Does a build-up accelerate in the room, not just in the track?
+5. Does a track in the third minute move differently from the first?
+
+### Open questions for a listening test
+
+- Does CROSS or SCAT read better on a hat at 1/16? Is 1/32 audible as a direction at all, or just as a texture?
+- How many position changes per phrase before the floor tires (rule 15)?
+- Does a vocal that jumps between lines help the lyrics, or hide them?
+- Is a swell of one wave per phrase felt on the tops, or only on the full mix?
+- Does a pad drift on its own add anything, or do two drifting stems cancel (vection, rule 14)?
